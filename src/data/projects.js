@@ -46,7 +46,7 @@ export const projects = [
     {
     index: '05',
     title: 'SPK Mumet (Sistem Pendukung Keputusan Multi-Metode)',
-    category: 'Full-Stack Web / PHP & MYSQL / Web Progamming / DSS',
+    category: 'Full-Stack Web / PHP & MYSQL / Web Programming / DSS',
     year: '2026',
     description:
       'A multi-method-based Decision Support System web platform for decision matrix computation, criterion weight normalization, and dynamic ranking of alternatives as a decision-making analysis solution.',
